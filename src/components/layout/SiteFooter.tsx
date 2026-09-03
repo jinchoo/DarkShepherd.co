@@ -85,7 +85,7 @@ const socialIcons: Record<SocialLink["icon"], ReactNode> = {
     </svg>
   ),
   tiktok: (
-    <svg viewBox="0 0 24 24" className="h-6 w-6" fill="currentColor" aria-hidden>
+    <svg viewBox="0 0 24 24" className="h-6 w-6" fill="#ffffff" aria-hidden>
       <path d="M19.59 6.69a4.83 4.83 0 0 1-3.77-4.31V2h-3.45v13.67a2.9 2.9 0 1 1-2.9-2.9c.3 0 .59.05.86.13V9.38a6.32 6.32 0 1 0 5.49 6.29V8.74a8.25 8.25 0 0 0 4.83 1.56V6.85c-.36 0-.72-.05-1.06-.16Z" />
     </svg>
   ),
