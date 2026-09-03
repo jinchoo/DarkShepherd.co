@@ -14,44 +14,68 @@ type FAQItem = {
 
 const faqs: FAQItem[] = [
   {
-    question: "What happens during the security review?",
+    question: "What is DarkShepherd?",
     answer:
-      "We walk through your Shopify store together and review which apps have access to your data. You’ll get a clear understanding of what each app can access and where there may be unnecessary or excessive permissions.",
+      "DarkShepherd helps Shopify merchants spot orders that may need attention before they turn into customer complaints, refunds, or operational disruptions.",
   },
   {
-    question: "Will you make any changes to my store?",
+    question: "What kinds of orders does DarkShepherd flag?",
     answer:
-      "No. This is a read-only review. We do not make any changes without your approval.",
+      "Examples include orders that are paid but not fulfilled, fulfilled without tracking, refunded while fulfillment is still active, or orders that have been sitting at the same stage longer than expected.",
   },
   {
-    question: "How long does the review take?",
+    question: "Does DarkShepherd change anything in my Shopify store?",
     answer:
-      "The guided session takes about 20 minutes. After the review, you’ll receive a clear summary of any risks and recommended next steps.",
+      "Not by default. DarkShepherd is designed to start read-only, so it can identify and surface issues without automatically changing your orders.",
   },
   {
-    question: "Do I need to install anything?",
+    question: "How is this different from just checking Shopify?",
     answer:
-      "No installation is required. We simply review your existing app setup together.",
+      "Shopify shows you the status of an order. DarkShepherd focuses on orders where the status doesn't match what should be happening next — then helps your team see what may need attention and what to check next.",
   },
   {
-    question: "What kind of risks do you typically find?",
+    question: "Does DarkShepherd replace Shopify?",
     answer:
-      "Most commonly, we find apps with broader access than necessary, unused apps that still retain permissions, and overlapping tools that create unnecessary exposure.",
+      "No. DarkShepherd works alongside Shopify and gives your team another layer of operational visibility.",
   },
   {
-    question: "Is this only for Shopify Plus stores?",
+    question: "Do I need to keep all of my current apps?",
     answer:
-      "No. This applies to any Shopify store using third-party apps.",
+      "Not necessarily. DarkShepherd is being built to replace several separate operational tools with one dashboard, so your team can monitor orders, exceptions, fulfillment, tracking, inventory issues, and next steps in one place.\n\nYou can still keep the systems that are essential to your operation, but the goal is to reduce unnecessary app overlap and dashboard hopping.",
   },
   {
-    question: "What happens after the review?",
+    question: "How quickly does DarkShepherd detect an issue?",
     answer:
-      "After the review, we’ll provide a clear risk summary and, if needed, recommend next steps or ongoing monitoring options.",
+      "DarkShepherd monitors order activity and looks for exceptions based on status, timing, and expected order progression. Exact timing can vary depending on the type of issue.",
   },
   {
-    question: "Why is this important?",
+    question: "Can my team see why an order was flagged?",
     answer:
-      "Many stores don’t realize how much access third-party apps retain over time. Without regular review, this can lead to unnecessary data exposure and potential security risks.",
+      "Yes. The goal is to show what happened, what appears unusual, and what your team may want to check next — without making you hunt through multiple screens.",
+  },
+  {
+    question: "Is DarkShepherd only for large Shopify stores?",
+    answer:
+      "No. DarkShepherd is designed for Shopify merchants of different sizes. It can be especially valuable as order volume grows and it becomes harder for a team to manually catch every order that needs attention.",
+  },
+  {
+    question: "Can DarkShepherd see my customers' information?",
+    answer:
+      "DarkShepherd only accesses the Shopify data needed to identify order exceptions and provide operational visibility. Access is limited to what is required for the service.",
+  },
+  {
+    question: "Is DarkShepherd available now?",
+    answer: "DarkShepherd is currently being prepared for beta access",
+  },
+  {
+    question: "When will the DarkShepherd beta be available?",
+    answer:
+      "DarkShepherd is currently being prepared for beta testing. We'll share more information about beta access as we get closer to launch.",
+  },
+  {
+    question: "Will beta users have to pay?",
+    answer:
+      "Beta terms will be explained before access is activated, so you'll know exactly what is included before committing.",
   },
   {
     question: "How can I contact DarkShepherd?",
@@ -60,7 +84,7 @@ const faqs: FAQItem[] = [
         You can reach us at{" "}
         <a
           href="mailto:jin@darkshepherd.co"
-          className="font-semibold no-underline bg-gradient-to-r from-amber-200 via-amber-400 to-amber-500 bg-clip-text text-transparent transition-colors hover:brightness-110"
+          className="bg-gradient-to-r from-amber-200 via-amber-400 to-amber-500 bg-clip-text font-semibold text-transparent no-underline transition-colors hover:brightness-110"
         >
           jin@darkshepherd.co
         </a>{" "}
@@ -72,7 +96,7 @@ const faqs: FAQItem[] = [
 
 export default function FAQPage() {
   return (
-    <div className="font-display relative bg-[#050816] text-slate-100">
+    <div className="relative bg-[#050816] font-display text-slate-100">
       <SiteBackground />
       <SiteHeader />
       <SiteMain internal>
@@ -81,7 +105,7 @@ export default function FAQPage() {
             <div className="mx-auto max-w-2xl text-center">
               <p>
                 <span
-                  className="inline-block text-balance text-xl font-semibold uppercase tracking-[0.18em] sm:text-2xl md:text-3xl md:tracking-[0.24em]"
+                  className="inline-block text-xl font-semibold tracking-[0.18em] text-balance uppercase sm:text-2xl md:text-3xl md:tracking-[0.24em]"
                   style={marketingEyebrowStyle}
                 >
                   Frequently Asked Questions
