@@ -130,7 +130,7 @@ export default function FAQPage() {
                       +
                     </span>
                   </summary>
-                  <div className="whitespace-re-line mt-3.5 text-sm leading-relaxed text-white/75 sm:text-base sm:leading-[1.7]">
+                  <div className="whitespace-pre-line mt-3.5 text-sm leading-relaxed text-white/75 sm:text-base sm:leading-[1.7]">
                     {item.answer}
                   </div>
                 </details>
