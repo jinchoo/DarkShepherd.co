@@ -182,9 +182,9 @@ export function SiteFooter() {
             </div>
 
             <p className="max-w-sm text-sm leading-relaxed text-slate-300/80">
-              Helping Shopify teams stay ahead of orders
+              Helping Shopify teams stay
               <br />
-              that need attention.
+              ahead of orders that need attention.
             </p>
 
             <div className="mt-2 sm:mt-3">
