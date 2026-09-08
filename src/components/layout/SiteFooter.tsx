@@ -182,9 +182,9 @@ export function SiteFooter() {
             </div>
 
             <p className="max-w-sm text-sm leading-relaxed text-slate-300/80">
-              Independent Shopify security +
+              Helping Shopify teams stay ahead of orders
               <br />
-              systems visibility for modern ecommerce brands.
+              that need attention.
             </p>
 
             <div className="mt-2 sm:mt-3">

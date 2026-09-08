@@ -74,8 +74,7 @@ const faqs: FAQItem[] = [
   },
   {
     question: "Will beta users have to pay?",
-    answer:
-      "Beta terms will be explained before access is activated, so you'll know exactly what is included before committing.",
+    answer: "No cost during the beta period",
   },
   {
     question: "How can I contact DarkShepherd?",
@@ -130,7 +129,7 @@ export default function FAQPage() {
                       +
                     </span>
                   </summary>
-                  <div className="whitespace-pre-line mt-3.5 text-sm leading-relaxed text-white/75 sm:text-base sm:leading-[1.7]">
+                  <div className="mt-3.5 text-sm leading-relaxed whitespace-pre-line text-white/75 sm:text-base sm:leading-[1.7]">
                     {item.answer}
                   </div>
                 </details>
