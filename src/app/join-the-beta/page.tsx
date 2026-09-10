@@ -195,7 +195,7 @@ export default function JoinTheBetaPage() {
                 <span className="bg-gradient-to-r from-gray-300 via-gray-400 to-gray-500 bg-clip-text text-transparent">
                   Join the{" "}
                 </span>
-                <span className={goldText}>DarkShepherd Beta</span>
+                <span className={goldText}>DarkShepherd™ Beta</span>
               </h1>
 
               <p className="mt-3 max-w-md text-balance text-[15px] leading-relaxed text-slate-200 sm:text-base">

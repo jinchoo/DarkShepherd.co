@@ -298,7 +298,7 @@ export function DashboardMockup() {
                     className="h-6 w-auto"
                   />
                   <span className={`text-[11px] font-bold tracking-[0.12em] ${goldText}`}>
-                    DARKSHEPHERD
+                    DARKSHEPHERD™
                   </span>
                 </div>
                 <Icon name="list" className="h-4 w-4 text-slate-500" />

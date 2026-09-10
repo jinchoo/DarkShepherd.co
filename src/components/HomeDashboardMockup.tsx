@@ -282,7 +282,7 @@ export function HomeDashboardMockup() {
                   className="h-6 w-auto"
                 />
                 <span className={`text-[11px] font-bold tracking-[0.12em] ${goldText}`}>
-                  DARKSHEPHERD
+                  DARKSHEPHERD™
                 </span>
               </div>
 
