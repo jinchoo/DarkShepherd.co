@@ -291,7 +291,9 @@ export default function WhyDarkShepherdPage() {
         <SiteContainer className="pt-12 pb-16 sm:pt-16 lg:pt-20">
           <section className="mx-auto max-w-5xl text-center">
             <h1 className="text-4xl leading-[1.08] font-bold tracking-[-0.02em] text-balance sm:text-5xl lg:text-[3.35rem] xl:text-[4.15rem]">
-              <span className={grayText}>Built for the orders that</span>{" "}
+              <span className={grayText}>Built for the orders</span>
+              <br />
+              <span className={grayText}>that</span>{" "}
               <span className={goldText}>need attention</span>
             </h1>
 

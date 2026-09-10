@@ -17,7 +17,7 @@ const navLinkActiveTextClass =
 const navItems = [
   { href: "/", label: "Home" },
   { href: "/product", label: "Product" },
-  { href: "/why-darkshepherd", label: "Why DarkShepherd™" },
+  { href: "/why-darkshepherd", label: "Why DarkShepherd" },
   { href: "/integrations", label: "Integrations" },
   { href: "/pricing", label: "Pricing" },
   { href: "/faq", label: "FAQ" },
