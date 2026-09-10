@@ -274,13 +274,13 @@ export default function ProductPage() {
       </div>
 
       <PawScrollButton
-        href="/integrations"
-        ariaLabel="Go to Integrations"
+        href="/why-darkshepherd"
+        ariaLabel="Go to Why DarkShepherd™"
         position="higher"
         mode="fixed"
         bottomOverrideClassName="bottom-4 sm:bottom-5 lg:bottom-6"
       />
-      <ScrollToNextPage prevHref="/" nextHref="/integrations" />
+      <ScrollToNextPage prevHref="/" nextHref="/why-darkshepherd" />
     </div>
   );
 }

@@ -235,7 +235,7 @@ export default function IntegrationsPage() {
         mode="fixed"
         bottomOverrideClassName="bottom-4 sm:bottom-5 lg:bottom-6"
       />
-      <ScrollToNextPage prevHref="/product" nextHref="/pricing" />
+      <ScrollToNextPage prevHref="/why-darkshepherd" nextHref="/pricing" />
     </div>
   );
 }

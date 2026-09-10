@@ -17,6 +17,7 @@ const navLinkActiveTextClass =
 const navItems = [
   { href: "/", label: "Home" },
   { href: "/product", label: "Product" },
+  { href: "/why-darkshepherd", label: "Why DarkShepherd™" },
   { href: "/integrations", label: "Integrations" },
   { href: "/pricing", label: "Pricing" },
   { href: "/faq", label: "FAQ" },
@@ -66,7 +67,7 @@ export function SiteHeader() {
             priority
           />
           <span className="flex min-w-0 flex-col">
-            <span className="truncate bg-gradient-to-r from-amber-200 via-amber-400 to-amber-500 bg-clip-text text-sm font-semibold tracking-[0.06em] text-transparent sm:text-lg lg:text-xl">
+            <span className="inline-block whitespace-nowrap bg-gradient-to-r from-amber-200 via-amber-400 to-amber-500 bg-clip-text text-sm font-semibold tracking-[0.12em] text-transparent sm:text-lg lg:text-xl">
               DarkShepherd™
             </span>
             <span className="truncate bg-gradient-to-r from-gray-300 via-gray-400 to-gray-500 bg-clip-text text-[9px] font-medium tracking-[0.04em] text-transparent sm:text-[10px] lg:text-[11px]">
