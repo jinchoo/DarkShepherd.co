@@ -55,7 +55,7 @@ export function SiteHeader() {
       <SiteContainer className="relative flex min-h-[4rem] items-center justify-between gap-3 py-2 sm:min-h-[4.5rem] sm:gap-4">
         <Link
           href="/"
-          className="flex min-w-0 shrink-0 items-center gap-2 sm:gap-3"
+          className="flex min-w-0 max-w-full items-center gap-2 max-md:overflow-hidden sm:gap-3 sm:shrink-0 lg:gap-4"
           onClick={(e) => handleNav(e, "/")}
         >
           <Image

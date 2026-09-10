@@ -307,43 +307,47 @@ export default function WhyDarkShepherdPage() {
           </section>
 
           <section className="mt-10 overflow-hidden rounded-[1.5rem] border border-amber-300/30 bg-[#050816]/80 shadow-[0_25px_80px_rgba(0,0,0,0.55)] backdrop-blur-sm sm:mt-12">
-            <div className="grid grid-cols-[minmax(0,1.6fr)_minmax(0,1fr)_minmax(0,1fr)_minmax(0,1fr)_minmax(0,1.25fr)] border-b border-white/10 bg-[#0b0f1a]/80">
-              <div className="px-4 py-4 text-left text-sm font-medium tracking-[0.18em] text-slate-300 uppercase">
-                &nbsp;
-              </div>
-              {toolColumns.map((column) => (
-                <div
-                  key={column.secondary}
-                  className="border-l border-white/10 px-4 py-4 text-center text-sm font-semibold tracking-[0.16em] text-slate-300/90 uppercase"
-                >
-                  <span className="block">{column.primary}</span>
-                  <span className="mt-1 block">{column.secondary}</span>
-                </div>
-              ))}
-              <div className="border-l border-amber-300/40 bg-gradient-to-r from-amber-200 via-amber-400 to-amber-500 px-4 py-4 text-center text-xl font-semibold text-slate-950 sm:text-2xl">
-                DarkShepherd™
-              </div>
-            </div>
-
-            {comparisonRows.map((row) => (
-              <div
-                key={row.label}
-                className="grid grid-cols-[minmax(0,1.6fr)_minmax(0,1fr)_minmax(0,1fr)_minmax(0,1fr)_minmax(0,1.25fr)] border-b border-white/10 last:border-b-0"
-              >
-                <div className="flex items-center gap-4 px-4 py-4">
-                  <span className="flex h-11 w-11 shrink-0 items-center justify-center rounded-full border border-amber-400/40 bg-white/[0.02] text-amber-300">
-                    <RowIcon icon={row.icon} />
-                  </span>
-                  <span className="text-left text-base font-semibold text-slate-400">
-                    {row.label}
-                  </span>
+            <div className="overflow-x-auto">
+              <div className="min-w-[900px] md:min-w-0">
+                <div className="grid grid-cols-[180px_repeat(4,180px)] border-b border-white/10 bg-[#0b0f1a]/80 md:grid-cols-[minmax(0,1.6fr)_minmax(0,1fr)_minmax(0,1fr)_minmax(0,1fr)_minmax(0,1.25fr)]">
+                  <div className="sticky left-0 z-10 border-r border-white/10 bg-[#0b0f1a]/90 px-4 py-4 text-left text-sm font-medium tracking-[0.18em] text-slate-300 uppercase md:static md:bg-[#0b0f1a]/80">
+                    &nbsp;
+                  </div>
+                  {toolColumns.map((column) => (
+                    <div
+                      key={column.secondary}
+                      className="border-l border-white/10 px-4 py-4 text-center text-sm font-semibold tracking-[0.16em] text-slate-300/90 uppercase"
+                    >
+                      <span className="block">{column.primary}</span>
+                      <span className="mt-1 block">{column.secondary}</span>
+                    </div>
+                  ))}
+                  <div className="border-l border-amber-300/40 bg-gradient-to-r from-amber-200 via-amber-400 to-amber-500 px-4 py-4 text-center text-xl font-semibold whitespace-nowrap text-slate-950 sm:text-2xl">
+                    DarkShepherd™
+                  </div>
                 </div>
 
-                {row.cells.map((cell, index) => (
-                  <ComparisonCell key={`${row.label}-${index}`} state={cell} />
+                {comparisonRows.map((row) => (
+                  <div
+                    key={row.label}
+                    className="grid grid-cols-[180px_repeat(4,180px)] border-b border-white/10 last:border-b-0 md:grid-cols-[minmax(0,1.6fr)_minmax(0,1fr)_minmax(0,1fr)_minmax(0,1fr)_minmax(0,1.25fr)]"
+                  >
+                    <div className="sticky left-0 z-10 flex items-center gap-4 border-r border-white/10 bg-[#050816]/90 px-4 py-4 md:static md:bg-transparent">
+                      <span className="flex h-11 w-11 shrink-0 items-center justify-center rounded-full border border-amber-400/40 bg-white/[0.02] text-amber-300">
+                        <RowIcon icon={row.icon} />
+                      </span>
+                      <span className="min-w-0 text-left text-base font-semibold text-slate-400">
+                        {row.label}
+                      </span>
+                    </div>
+
+                    {row.cells.map((cell, index) => (
+                      <ComparisonCell key={`${row.label}-${index}`} state={cell} />
+                    ))}
+                  </div>
                 ))}
               </div>
-            ))}
+            </div>
           </section>
 
           <div className="mx-auto mt-8 flex max-w-4xl flex-wrap items-center justify-center gap-6 text-sm text-slate-300/90 sm:gap-10">
