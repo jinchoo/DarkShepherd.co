@@ -174,10 +174,12 @@ export function SiteFooter() {
                 className="h-11 w-auto"
               />
               <div className="flex flex-col">
-                <span className="bg-gradient-to-r from-amber-200 via-amber-400 to-amber-500 bg-clip-text text-lg font-semibold tracking-[0.06em] text-transparent">
+                <span className="inline-block whitespace-nowrap bg-gradient-to-r from-amber-200 via-amber-400 to-amber-500 bg-clip-text text-sm font-semibold tracking-[0.12em] text-transparent sm:text-lg lg:text-xl">
                   DarkShepherd™
                 </span>
-                <span className="text-xs text-slate-400">Protecting One Pack at a Time.</span>
+                <span className="truncate bg-gradient-to-r from-gray-300 via-gray-400 to-gray-500 bg-clip-text text-[9px] font-medium tracking-[0.04em] text-transparent sm:text-[10px] lg:text-[11px]">
+                  Protecting One Pack at a Time
+                </span>
               </div>
             </div>
 
