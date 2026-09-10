@@ -237,7 +237,7 @@ export function SiteFooter() {
             <span className="h-px flex-1 bg-white/10" aria-hidden />
             <Image
               src="/darkshepherd-nav-logo.png"
-              alt="DarkShepherd"
+              alt="DarkShepherd™"
               width={144}
               height={160}
               className="h-8 w-auto opacity-90"
@@ -247,7 +247,7 @@ export function SiteFooter() {
 
           <div className="-mt-6 flex flex-col gap-3 text-xs text-slate-400 sm:flex-row sm:items-end sm:justify-between">
             <div className="flex flex-col gap-1">
-              <span>© 2026 DarkShepherd. All rights reserved.</span>
+              <span>© 2026 DarkShepherd™. All rights reserved.</span>
               <span>A product of CodeCraftBrew LLC</span>
             </div>
             <div className="flex flex-wrap items-center gap-x-2 gap-y-1">
