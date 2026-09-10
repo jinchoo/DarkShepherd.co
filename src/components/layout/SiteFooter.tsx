@@ -175,7 +175,7 @@ export function SiteFooter() {
               />
               <div className="flex flex-col">
                 <span className="bg-gradient-to-r from-amber-200 via-amber-400 to-amber-500 bg-clip-text text-lg font-semibold tracking-[0.06em] text-transparent">
-                  DarkShepherd
+                  DarkShepherd™
                 </span>
                 <span className="text-xs text-slate-400">Protecting One Pack at a Time.</span>
               </div>
