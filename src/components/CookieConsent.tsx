@@ -54,7 +54,7 @@ export function CookieConsent() {
             href="/privacy"
             className="font-medium text-amber-300 underline-offset-2 hover:underline"
           >
-            Privacy Policy
+            Privacy & Data Protection
           </Link>{" "}
           and{" "}
           <Link

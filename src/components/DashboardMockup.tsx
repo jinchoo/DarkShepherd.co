@@ -356,7 +356,7 @@ export function DashboardMockup() {
               <div className="flex items-center gap-2">
                 <span className="flex items-center gap-1.5 rounded-lg border border-white/10 bg-white/[0.03] px-2.5 py-1.5 text-[11px] text-slate-300">
                   <Icon name="calendar" className="h-3.5 w-3.5 text-slate-400" />
-                  May 7 – May 14, 2024
+                  May 7 – May 13
                 </span>
                 <span className="flex items-center gap-1.5 rounded-lg border border-white/10 bg-white/[0.03] px-2.5 py-1.5 text-[11px] text-slate-300">
                   <Icon name="filter" className="h-3.5 w-3.5 text-slate-400" />

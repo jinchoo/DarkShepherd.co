@@ -3,6 +3,7 @@ import { PawScrollButton } from "@/components/PawScrollButton";
 import { ScrollToNextPage } from "@/components/ScrollToNextPage";
 import { SiteBackground } from "@/components/layout/SiteBackground";
 import { SiteContainer } from "@/components/layout/SiteContainer";
+import { SiteFooter } from "@/components/layout/SiteFooter";
 import { SiteHeader } from "@/components/layout/SiteHeader";
 
 export const metadata = {
@@ -419,6 +420,8 @@ export default function WhyDarkShepherdPage() {
           </section>
         </SiteContainer>
       </div>
+
+      <SiteFooter />
 
       <PawScrollButton
         href="/integrations"

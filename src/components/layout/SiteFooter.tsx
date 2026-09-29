@@ -254,7 +254,13 @@ export function SiteFooter() {
             </div>
             <div className="flex flex-wrap items-center gap-x-2 gap-y-1">
               <Link href="/privacy" className={linkClass}>
-                Privacy Policy
+                Privacy & Data Protection
+              </Link>
+              <span aria-hidden className="text-slate-600">
+                •
+              </span>
+              <Link href="/data-retention" className={linkClass}>
+                Data Retention
               </Link>
               <span aria-hidden className="text-slate-600">
                 •
@@ -266,11 +272,8 @@ export function SiteFooter() {
                 •
               </span>
               <Link href="/terms" className={linkClass}>
-                Terms of Service
+                Terms
               </Link>
-              <span aria-hidden className="text-slate-600">
-                •
-              </span>
             </div>
           </div>
         </div>

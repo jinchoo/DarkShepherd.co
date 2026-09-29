@@ -165,6 +165,29 @@ export default function TermsOfServicePage() {
 
             <section className="flex flex-col gap-3">
               <h2 className="text-lg font-semibold text-white/90 sm:text-xl">
+                Privacy and Data Protection
+              </h2>
+              <p className="text-base leading-relaxed text-white/75">
+                Merchant use of DarkShepherd is also subject to the{" "}
+                <SmoothLink
+                  href="/privacy"
+                  className="bg-gradient-to-r from-amber-200 via-amber-400 to-amber-500 bg-clip-text font-medium text-transparent underline-offset-2 hover:underline"
+                >
+                  Privacy & Data Protection Policy
+                </SmoothLink>{" "}
+                and the{" "}
+                <SmoothLink
+                  href="/data-retention"
+                  className="bg-gradient-to-r from-amber-200 via-amber-400 to-amber-500 bg-clip-text font-medium text-transparent underline-offset-2 hover:underline"
+                >
+                  Data Retention Policy
+                </SmoothLink>
+                .
+              </p>
+            </section>
+
+            <section className="flex flex-col gap-3">
+              <h2 className="text-lg font-semibold text-white/90 sm:text-xl">
                 Changes to These Terms
               </h2>
               <p className="text-base leading-relaxed text-white/75">

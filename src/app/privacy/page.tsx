@@ -11,10 +11,29 @@ import { SiteMain } from "@/components/layout/SiteMain";
 import { marketingEyebrowStyle } from "@/lib/marketing-styles";
 
 export const metadata: Metadata = {
-  title: "Privacy Policy | DarkShepherd",
+  title: "Privacy & Data Protection Policy | DarkShepherd",
   description:
-    "How DarkShepherd collects, uses, and protects the information you share with us.",
+    "How DarkShepherd, a product of CodeCraftBrew LLC, processes Shopify and operational data for its order-operations Beta.",
 };
+
+const inlineLinkClass =
+  "bg-gradient-to-r from-amber-200 via-amber-400 to-amber-500 bg-clip-text font-medium text-transparent underline-offset-2 hover:underline";
+
+function PolicyList({ items }: { items: string[] }) {
+  return (
+    <ul className="flex flex-col gap-2 pl-1 text-base leading-relaxed text-white/75">
+      {items.map((item) => (
+        <li key={item} className="flex items-start gap-3">
+          <span
+            aria-hidden
+            className="mt-2 h-1.5 w-1.5 flex-none rounded-full bg-amber-400"
+          />
+          <span>{item}</span>
+        </li>
+      ))}
+    </ul>
+  );
+}
 
 export default function PrivacyPolicyPage() {
   return (
@@ -41,124 +60,178 @@ export default function PrivacyPolicyPage() {
                 className="inline-block text-xl font-semibold uppercase tracking-[0.18em] sm:text-2xl md:text-3xl md:tracking-[0.22em]"
                 style={marketingEyebrowStyle}
               >
-                Privacy Policy
+                Privacy & Data Protection Policy
               </span>
               <p className="text-sm text-white/55">
-                Effective Date: March 18, 2026
+                Effective Date: September 28, 2026
               </p>
             </header>
 
             <p className="text-base leading-relaxed text-white/75 sm:text-lg">
-              DarkShepherd (&quot;we,&quot; &quot;our,&quot; or &quot;us&quot;)
-              respects your privacy and is committed to protecting the
-              information you share with us.
+              DarkShepherd is a product of CodeCraftBrew LLC. This policy
+              describes how DarkShepherd processes Shopify and operational data
+              to provide its order-operations functionality.
             </p>
 
             <section className="flex flex-col gap-3">
               <h2 className="text-lg font-semibold text-white/90 sm:text-xl">
-                Information We Collect
+                Information Processed
               </h2>
               <p className="text-base leading-relaxed text-white/75">
-                We may collect information including:
+                DarkShepherd processes only Shopify data reasonably necessary to
+                provide its order-operations functionality. Current Beta
+                functionality may process:
               </p>
-              <ul className="flex flex-col gap-2 pl-1 text-base leading-relaxed text-white/75">
-                {[
-                  "Name",
-                  "Email address",
-                  "Company name",
-                  "Website URL",
-                  "Information submitted through contact forms",
-                  "Scheduling information provided through Calendly",
-                  "Website usage data through analytics tools",
-                ].map((item) => (
-                  <li key={item} className="flex items-start gap-3">
-                    <span aria-hidden className="mt-2 h-1.5 w-1.5 flex-none rounded-full bg-amber-400" />
-                    <span>{item}</span>
-                  </li>
-                ))}
-              </ul>
-            </section>
-
-            <section className="flex flex-col gap-3">
-              <h2 className="text-lg font-semibold text-white/90 sm:text-xl">
-                How We Use Information
-              </h2>
+              <PolicyList
+                items={[
+                  "Order identifiers and order status",
+                  "Payment status",
+                  "Fulfillment status and fulfillment events",
+                  "Tracking status and tracking information",
+                  "Refund and cancellation status",
+                  "Order timestamps and operational event history",
+                  "Shopify shop and application session information",
+                  "Investigation notes, investigation status, ownership, and operational records created in DarkShepherd",
+                ]}
+              />
               <p className="text-base leading-relaxed text-white/75">
-                We use collected information to:
-              </p>
-              <ul className="flex flex-col gap-2 pl-1 text-base leading-relaxed text-white/75">
-                {[
-                  "Respond to inquiries",
-                  "Schedule consultations",
-                  "Improve our website and services",
-                  "Analyze website performance",
-                  "Communicate with prospective customers",
-                ].map((item) => (
-                  <li key={item} className="flex items-start gap-3">
-                    <span aria-hidden className="mt-2 h-1.5 w-1.5 flex-none rounded-full bg-amber-400" />
-                    <span>{item}</span>
-                  </li>
-                ))}
-              </ul>
-            </section>
-
-            <section className="flex flex-col gap-3">
-              <h2 className="text-lg font-semibold text-white/90 sm:text-xl">
-                Analytics and Tracking
-              </h2>
-              <p className="text-base leading-relaxed text-white/75">
-                We may use analytics and tracking technologies including:
-              </p>
-              <ul className="flex flex-col gap-2 pl-1 text-base leading-relaxed text-white/75">
-                {[
-                  "Google Analytics",
-                  "LinkedIn Insight Tag",
-                  "Website performance tools",
-                ].map((item) => (
-                  <li key={item} className="flex items-start gap-3">
-                    <span aria-hidden className="mt-2 h-1.5 w-1.5 flex-none rounded-full bg-amber-400" />
-                    <span>{item}</span>
-                  </li>
-                ))}
-              </ul>
-              <p className="text-base leading-relaxed text-white/75">
-                These services may collect information regarding your interaction
-                with our website.
+                DarkShepherd currently does not require customer name, email
+                address, phone number, or street address for Beta V1
+                functionality.
               </p>
             </section>
 
             <section className="flex flex-col gap-3">
               <h2 className="text-lg font-semibold text-white/90 sm:text-xl">
-                Information Sharing
+                How Information Is Used
               </h2>
               <p className="text-base leading-relaxed text-white/75">
-                We do not sell personal information.
+                DarkShepherd uses this information to:
               </p>
+              <PolicyList
+                items={[
+                  "Identify orders requiring merchant attention",
+                  "Detect order-status mismatches and stalled activity",
+                  "Provide investigation context and operational history",
+                  "Recommend next actions to merchant teams",
+                  "Maintain investigation workflow and history",
+                  "Operate, secure, troubleshoot, and improve DarkShepherd",
+                ]}
+              />
               <p className="text-base leading-relaxed text-white/75">
-                We may share information with trusted service providers necessary
-                to operate our business, including scheduling, analytics, website
-                hosting, and email communication services.
+                Protected customer data is not used for advertising, customer
+                profiling, or sale of personal information.
               </p>
             </section>
 
             <section className="flex flex-col gap-3">
               <h2 className="text-lg font-semibold text-white/90 sm:text-xl">
-                Data Security
+                Purpose Limitation and Data Minimization
               </h2>
               <p className="text-base leading-relaxed text-white/75">
-                We implement reasonable security measures designed to protect
-                information from unauthorized access, disclosure, or misuse.
+                DarkShepherd limits processing to what is reasonably necessary
+                for the order-operations functionality a merchant uses. Access
+                to Shopify data is limited to the permissions required for that
+                functionality. Beta V1 does not request customer name, email
+                address, phone number, or street address.
               </p>
             </section>
 
             <section className="flex flex-col gap-3">
               <h2 className="text-lg font-semibold text-white/90 sm:text-xl">
-                Your Rights
+                Service Providers
               </h2>
               <p className="text-base leading-relaxed text-white/75">
-                Depending on your location, you may have rights regarding access,
-                correction, deletion, or restriction of your personal
-                information.
+                DarkShepherd uses service providers to host the application,
+                store operational records, and connect to Shopify. Those
+                providers process information only as needed to provide the
+                service. DarkShepherd does not sell personal information to
+                service providers or other third parties.
+              </p>
+            </section>
+
+            <section className="flex flex-col gap-3">
+              <h2 className="text-lg font-semibold text-white/90 sm:text-xl">
+                Security
+              </h2>
+              <p className="text-base leading-relaxed text-white/75">
+                DarkShepherd uses encrypted connections for data in transit and
+                managed infrastructure designed to provide encryption at rest
+                and access controls.
+              </p>
+            </section>
+
+            <section className="flex flex-col gap-3">
+              <h2 className="text-lg font-semibold text-white/90 sm:text-xl">
+                Data Retention
+              </h2>
+              <p className="text-base leading-relaxed text-white/75">
+                DarkShepherd retains merchant and operational data only for as
+                long as needed to provide the service, as described in the{" "}
+                <SmoothLink href="/data-retention" className={inlineLinkClass}>
+                  Data Retention Policy
+                </SmoothLink>
+                . Protected customer data is not retained indefinitely or for
+                speculative future use.
+              </p>
+            </section>
+
+            <section className="flex flex-col gap-3">
+              <h2 className="text-lg font-semibold text-white/90 sm:text-xl">
+                Merchant Responsibilities
+              </h2>
+              <p className="text-base leading-relaxed text-white/75">
+                Merchants remain responsible for their Shopify store, their
+                customers, and the notices they provide about how store data is
+                used. Merchants should grant DarkShepherd only the Shopify
+                access required for the functionality they use. Investigation
+                notes and workflow records created in DarkShepherd are the
+                merchant&apos;s operational records.
+              </p>
+            </section>
+
+            <section className="flex flex-col gap-3">
+              <h2 className="text-lg font-semibold text-white/90 sm:text-xl">
+                Data Requests and Deletion
+              </h2>
+              <p className="text-base leading-relaxed text-white/75">
+                Merchants may request access to, correction of, or deletion of
+                data DarkShepherd holds for their shop by contacting us at the
+                address below. After app uninstall or account termination,
+                DarkShepherd deletes or de-identifies merchant and protected
+                customer data under its control within 30 days, except where a
+                longer period is described in the{" "}
+                <SmoothLink href="/data-retention" className={inlineLinkClass}>
+                  Data Retention Policy
+                </SmoothLink>
+                .
+              </p>
+            </section>
+
+            <section className="flex flex-col gap-3">
+              <h2 className="text-lg font-semibold text-white/90 sm:text-xl">
+                Marketing Website
+              </h2>
+              <p className="text-base leading-relaxed text-white/75">
+                Visitors to this marketing website may submit a name, email
+                address, company, website, or scheduling details through contact
+                and beta forms. That information is used to respond to inquiries
+                and operate the website. Cookie and analytics practices are
+                described in the{" "}
+                <SmoothLink href="/cookie-policy" className={inlineLinkClass}>
+                  Cookie Policy
+                </SmoothLink>
+                .
+              </p>
+            </section>
+
+            <section className="flex flex-col gap-3">
+              <h2 className="text-lg font-semibold text-white/90 sm:text-xl">
+                Changes to This Policy
+              </h2>
+              <p className="text-base leading-relaxed text-white/75">
+                We may update this policy from time to time. Updates will be
+                posted on this page with a revised effective date.
               </p>
             </section>
 
@@ -167,23 +240,12 @@ export default function PrivacyPolicyPage() {
                 Contact
               </h2>
               <p className="text-base leading-relaxed text-white/75">
-                Questions regarding this Privacy Policy may be directed to:{" "}
-                <a
-                  href="mailto:jin@darkshepherd.co"
-                  className="bg-gradient-to-r from-amber-200 via-amber-400 to-amber-500 bg-clip-text font-medium text-transparent underline-offset-2 hover:underline"
-                >
+                DarkShepherd / CodeCraftBrew LLC
+              </p>
+              <p className="text-base leading-relaxed text-white/75">
+                <a href="mailto:jin@darkshepherd.co" className={inlineLinkClass}>
                   jin@darkshepherd.co
                 </a>
-              </p>
-            </section>
-
-            <section className="flex flex-col gap-3">
-              <h2 className="text-lg font-semibold text-white/90 sm:text-xl">
-                Changes
-              </h2>
-              <p className="text-base leading-relaxed text-white/75">
-                We may update this Privacy Policy periodically. Updates will be
-                posted on this page with a revised effective date.
               </p>
             </section>
           </article>

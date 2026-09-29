@@ -2,6 +2,7 @@ import type { ReactNode } from "react";
 import Image from "next/image";
 import { BetaSignupForm } from "@/components/BetaSignupForm";
 import { SiteContainer } from "@/components/layout/SiteContainer";
+import { SiteFooter } from "@/components/layout/SiteFooter";
 import { SiteHeader } from "@/components/layout/SiteHeader";
 
 export const metadata = {
@@ -371,6 +372,8 @@ export default function JoinTheBetaPage() {
           </div>
         </SiteContainer>
       </section>
+
+      <SiteFooter />
     </div>
   );
 }

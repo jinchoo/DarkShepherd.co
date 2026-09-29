@@ -339,7 +339,7 @@ export function HomeDashboardMockup() {
               </div>
               <span className="flex items-center gap-1.5 rounded-lg border border-white/10 bg-white/[0.03] px-2.5 py-1.5 text-[11px] text-slate-300">
                 <Icon name="calendar" className="h-3.5 w-3.5 text-slate-400" />
-                May 7 – May 13, 2025
+                May 7 – May 13
                 <Icon name="chevronDown" className="h-3.5 w-3.5 text-slate-500" />
               </span>
             </div>
