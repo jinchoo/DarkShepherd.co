@@ -3,16 +3,16 @@
  * Run: node scripts/crop-shield.js
  * Output: public/darkshepherd_logo1_cropped.png (use this in the hero; replace original if desired)
  */
-const sharp = require("sharp");
-const path = require("path");
-const fs = require("fs");
-
-const inputPath = path.join(__dirname, "..", "public", "darkshepherd_logo1.png");
-const outputPath = path.join(__dirname, "..", "public", "darkshepherd_logo1_cropped.png");
 
 async function main() {
+  const { default: sharp } = await import("sharp");
+  const path = await import("node:path");
+  const fs = await import("node:fs");
+
+  const inputPath = path.join(__dirname, "..", "public", "darkshepherd_logo1.png");
+  const outputPath = path.join(__dirname, "..", "public", "darkshepherd_logo1_cropped.png");
+
   const image = sharp(inputPath);
-  const meta = await image.metadata();
   const { data, info } = await image
     .ensureAlpha()
     .raw()

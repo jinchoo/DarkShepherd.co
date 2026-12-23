@@ -25,7 +25,6 @@ export function PawScrollButton({
   ariaLabel = "Go to Product",
   position = "higher",
   mode = "fixed",
-  bottomOverrideClassName: _bottomOverrideClassName,
 }: PawScrollButtonProps) {
   const [isVisible, setIsVisible] = React.useState(false);
   const [mounted, setMounted] = React.useState(false);

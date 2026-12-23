@@ -6,7 +6,8 @@ export async function loadCalendlyWidgetScript(): Promise<void> {
   // no-op (popup removed)
 }
 
-export async function openCalendlyPopup(_eventUrl: string): Promise<void> {
+export async function openCalendlyPopup(eventUrl: string): Promise<void>;
+export async function openCalendlyPopup(): Promise<void> {
   // no-op (popup removed)
 }
 
@@ -18,7 +19,8 @@ export function isCalendlyReady(): boolean {
   return false;
 }
 
-export function subscribeCalendlyReady(_listener: () => void): () => void {
+export function subscribeCalendlyReady(listener: () => void): () => void;
+export function subscribeCalendlyReady(): () => void {
   return () => {};
 }
 

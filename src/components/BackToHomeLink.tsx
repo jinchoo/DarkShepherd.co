@@ -1,11 +1,12 @@
 "use client";
 
+import Link from "next/link";
 import { useRouter } from "next/navigation";
 
 export function BackToHomeLink() {
   const router = useRouter();
 
-  function handleClick(e: React.MouseEvent) {
+  function handleClick(e: React.MouseEvent<HTMLAnchorElement>) {
     e.preventDefault();
     const navigate = () => {
       window.scrollTo(0, 0);
@@ -19,7 +20,7 @@ export function BackToHomeLink() {
   }
 
   return (
-    <a
+    <Link
       href="/"
       onClick={handleClick}
       className="inline-flex items-center gap-2 text-sm font-semibold text-amber-300/90 transition hover:text-amber-200"
@@ -27,6 +28,6 @@ export function BackToHomeLink() {
     >
       <span aria-hidden>↑</span>
       Back to Home
-    </a>
+    </Link>
   );
 }
