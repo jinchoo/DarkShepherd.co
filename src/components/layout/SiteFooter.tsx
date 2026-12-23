@@ -1,6 +1,7 @@
 import type { ReactNode } from "react";
 import Image from "next/image";
 import Link from "next/link";
+import { CookiePreferencesButton } from "@/components/CookiePreferencesButton";
 import { SiteContainer } from "./SiteContainer";
 
 type FooterLink = {
@@ -268,6 +269,10 @@ export function SiteFooter() {
               <Link href="/cookie-policy" className={linkClass}>
                 Cookie Policy
               </Link>
+              <span aria-hidden className="text-slate-600">
+                •
+              </span>
+              <CookiePreferencesButton className={linkClass} />
               <span aria-hidden className="text-slate-600">
                 •
               </span>

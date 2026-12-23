@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import { Geist, Geist_Mono, Playfair_Display, Space_Grotesk } from "next/font/google";
 import "./globals.css";
+import { ApolloTracker } from "@/components/ApolloTracker";
 import { CookieConsent } from "@/components/CookieConsent";
 import { ScrollToTopOnRouteChange } from "@/components/ScrollToTopOnRouteChange";
 
@@ -59,6 +60,7 @@ export default function RootLayout({
       >
         <ScrollToTopOnRouteChange />
         <main className="flex-1">{children}</main>
+        <ApolloTracker />
         <CookieConsent />
       </body>
     </html>

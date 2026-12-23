@@ -63,7 +63,7 @@ export default function PrivacyPolicyPage() {
                 Privacy & Data Protection Policy
               </span>
               <p className="text-sm text-white/55">
-                Effective Date: September 28, 2026
+                Effective Date: December 23, 2026
               </p>
             </header>
 
@@ -145,8 +145,11 @@ export default function PrivacyPolicyPage() {
                 DarkShepherd uses service providers to host the application,
                 store operational records, and connect to Shopify. Those
                 providers process information only as needed to provide the
-                service. DarkShepherd does not sell personal information to
-                service providers or other third parties.
+                service. If you consent to Apollo.io visitor identification on
+                this marketing website, Apollo.io processes website visit
+                information as described below. DarkShepherd does not sell
+                personal information to service providers or other third
+                parties.
               </p>
             </section>
 
@@ -216,8 +219,20 @@ export default function PrivacyPolicyPage() {
                 Visitors to this marketing website may submit a name, email
                 address, company, website, or scheduling details through contact
                 and beta forms. That information is used to respond to inquiries
-                and operate the website. Cookie and analytics practices are
-                described in the{" "}
+                and operate the website.
+              </p>
+              <p className="text-base leading-relaxed text-white/75">
+                With your consent, DarkShepherd uses Apollo.io to identify
+                companies that visit this marketing website. Apollo.io may
+                collect technical and browsing information such as IP address,
+                device and browser details, pages viewed, and referring pages,
+                and may associate a visit with a company or professional
+                profile. This tracking is used to understand which organizations
+                visit DarkShepherd and to support sales and marketing outreach.
+                Apollo.io loads only after you accept this tracking. It does not
+                load if consent is declined or has not been given. You can
+                change or withdraw consent at any time through Cookie
+                Preferences. Cookie practices are described in the{" "}
                 <SmoothLink href="/cookie-policy" className={inlineLinkClass}>
                   Cookie Policy
                 </SmoothLink>

@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { CookiePreferencesButton } from "@/components/CookiePreferencesButton";
 import { SmoothLink } from "@/components/SmoothLink";
 import {
   InternalBackLinkRow,
@@ -44,14 +45,14 @@ export default function CookiePolicyPage() {
                 Cookie Policy
               </span>
               <p className="text-sm text-white/55">
-                Effective Date: March 18, 2026
+                Effective Date: December 23, 2026
               </p>
             </header>
 
             <p className="text-base leading-relaxed text-white/75 sm:text-lg">
-              DarkShepherd uses cookies and similar technologies to improve
-              website functionality and understand how visitors interact with our
-              website.
+              DarkShepherd uses cookies and similar technologies to operate this
+              marketing website and, with your consent, to identify visiting
+              companies through Apollo.io.
             </p>
 
             <section className="flex flex-col gap-3">
@@ -86,54 +87,23 @@ export default function CookiePolicyPage() {
                   className="text-base font-semibold"
                   style={marketingEyebrowStyle}
                 >
-                  Analytics Cookies
+                  Visitor Identification
                 </h3>
                 <p className="text-base leading-relaxed text-white/75">
-                  Help us understand website usage and improve user experience.
+                  With your consent, DarkShepherd loads the Apollo.io website
+                  tracker on this marketing website. Apollo.io may use cookies
+                  and similar technologies to collect technical and browsing
+                  information, such as IP address, device and browser details,
+                  pages viewed, and referring pages, and may associate a visit
+                  with a company or professional profile.
                 </p>
                 <p className="text-base leading-relaxed text-white/75">
-                  Examples may include:
+                  Apollo visitor identification is used to understand which
+                  organizations visit DarkShepherd and to support sales and
+                  marketing outreach. The Apollo tracker loads only after you
+                  accept this tracking. It does not load if consent is declined
+                  or has not been given.
                 </p>
-                <ul className="flex flex-col gap-2 pl-1 text-base leading-relaxed text-white/75">
-                  {["Google Analytics", "Website performance monitoring tools"].map(
-                    (item) => (
-                      <li key={item} className="flex items-start gap-3">
-                        <span
-                          aria-hidden
-                          className="mt-2 h-1.5 w-1.5 flex-none rounded-full bg-amber-400"
-                        />
-                        <span>{item}</span>
-                      </li>
-                    ),
-                  )}
-                </ul>
-              </div>
-
-              <div className="flex flex-col gap-2">
-                <h3
-                  className="text-base font-semibold"
-                  style={marketingEyebrowStyle}
-                >
-                  Marketing Cookies
-                </h3>
-                <p className="text-base leading-relaxed text-white/75">
-                  May be used to measure the effectiveness of marketing campaigns
-                  and understand visitor engagement.
-                </p>
-                <p className="text-base leading-relaxed text-white/75">
-                  Examples may include:
-                </p>
-                <ul className="flex flex-col gap-2 pl-1 text-base leading-relaxed text-white/75">
-                  {["LinkedIn Insight Tag", "Meta Pixel"].map((item) => (
-                    <li key={item} className="flex items-start gap-3">
-                      <span
-                        aria-hidden
-                        className="mt-2 h-1.5 w-1.5 flex-none rounded-full bg-amber-400"
-                      />
-                      <span>{item}</span>
-                    </li>
-                  ))}
-                </ul>
               </div>
             </section>
 
@@ -142,8 +112,12 @@ export default function CookiePolicyPage() {
                 Managing Cookies
               </h2>
               <p className="text-base leading-relaxed text-white/75">
-                You may control cookies through your browser settings. Disabling
-                certain cookies may affect website functionality.
+                You can accept, reject, or change Apollo visitor identification
+                at any time using{" "}
+                <CookiePreferencesButton className="bg-gradient-to-r from-amber-200 via-amber-400 to-amber-500 bg-clip-text font-medium text-transparent underline-offset-2 hover:underline" />
+                . Withdrawing consent stops further Apollo tracking. You may also
+                control cookies through your browser settings. Disabling certain
+                cookies may affect website functionality.
               </p>
             </section>
 
